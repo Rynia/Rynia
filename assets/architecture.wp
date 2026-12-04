@@ -1,0 +1,27 @@
+title: Rynia Systems — Open-Source Architecture
+subtitle: Zero-dependency TypeScript primitives powering production apps — animated with wirepulse
+theme: auto
+direction: LR
+speed: normal
+
+group oss "Zero-Dependency Primitives" color=cyan
+group prod "Shipped Products" color=violet
+group adopt "Ecosystem & Users" color=emerald
+
+node wirepulse "wirepulse" sub="Zero-JS Animated SVGs" icon=sparkles color=cyan badge="v0.2.0" group=oss pulse=true col=0 row=0
+node kernel "local-first-kernel" sub="EventLog Micro-Kernel" icon=cpu color=violet badge="v1.0.0" group=oss col=0 row=1
+node guard "expo-release-guard" sub="Store Safety CLI" icon=shield color=amber badge="v1.0.0" group=oss col=0 row=2
+node receipt "receipt-renderer" sub="9:16 Thermal AST" icon=code color=emerald badge="v1.0.0" group=oss col=0 row=3
+
+node studio "Rynia Studios" sub="WebGL · Docs · Studio" icon=globe color=violet badge="Live" group=prod pulse=true col=1 row=0
+node kalanla "KALANLA" sub="Zero-Waste Kitchen OS" icon=mobile color=emerald badge="iOS Live" group=prod pulse=true col=1 row=2
+
+node devs "OSS Developers" sub="npm · GitHub · Web" icon=terminal color=cyan group=adopt pulse=true col=2 row=0
+node users "Mobile Users" sub="App Store & Android" icon=user color=emerald group=adopt col=2 row=2
+
+wirepulse -> studio "animated SVG" flow=packet color=cyan speed=fast packets=2
+studio -> devs "npx & web" flow=packet color=violet speed=fast
+kernel -> kalanla "state & undo" flow=packet color=violet
+guard -> kalanla "pre-flight" flow=dash color=amber
+receipt -> kalanla "thermal AST" flow=pulse color=emerald
+kalanla -> users "production" flow=packet color=emerald speed=fast packets=2

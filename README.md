@@ -5,7 +5,7 @@
 **Independent Systems Craftsman & Software Architect**  
 *Craft over bloat — zero-dependency TypeScript primitives extracted from real products I ship.*
 
-[![Rynia Studios](https://img.shields.io/badge/Rynia_Studios-ryniastudios.netlify.app-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee)](https://ryniastudios.netlify.app)
+[![Rynia Studios](https://img.shields.io/badge/Rynia_Studios-ryniastudios.pages.dev-0f172a?style=for-the-badge&logo=cloudflarepages&logoColor=F38020)](https://ryniastudios.pages.dev)
 [![wirepulse Live Studio](https://img.shields.io/badge/Try_wirepulse-Live_Studio-0891b2?style=for-the-badge&logo=svg&logoColor=white)](https://rynia.github.io/wirepulse/)
 [![X @RyniaStudio](https://img.shields.io/badge/@RyniaStudio-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RyniaStudio)
 [![GitHub Followers](https://img.shields.io/github/followers/Rynia?label=Followers&style=for-the-badge&color=10b981&logo=github)](https://github.com/Rynia?tab=followers)
@@ -19,7 +19,7 @@
 Every open-source package I publish follows three non-negotiable rules:
 
 - **Zero Runtime Dependencies** — Fast `npx` cold starts, tiny footprints, zero supply-chain bloat.
-- **Battle-Tested in Production** — Primitives extracted directly from real apps like **[KALANLA](https://github.com/Rynia/KALANLA)** and **[Rynia Studios](https://github.com/Rynia/RyniaStudioSite)**.
+- **Production-Tested** — Used in shipped work: **[wirepulse](https://github.com/Rynia/wirepulse)** is showcased on **[Rynia Studios](https://ryniastudios.pages.dev)**.
 - **Local-First & Deterministic** — Software you own, running on your device, without forced cloud lock-in or telemetry.
 
 ---
@@ -27,32 +27,59 @@ Every open-source package I publish follows three non-negotiable rules:
 ### System Architecture
 
 <p align="center">
-  <img src="./assets/architecture.svg" alt="Rynia Systems Open-Source Architecture" width="100%" />
+  <img src="./assets/architecture.svg" alt="Rynia ecosystem: shipped products, wirepulse, and its distribution channels" width="100%" />
 </p>
 
 <p align="center">
-  <sub>Animated directly inside GitHub README with <a href="https://github.com/Rynia/wirepulse"><b>wirepulse</b></a> — pure zero-JS SVG with auto Dark/Light mode (<a href="./assets/architecture.wp">view source</a>).</sub>
+  <sub>Animated directly inside GitHub README with <a href="https://github.com/Rynia/wirepulse"><b>wirepulse v0.6.1</b></a> — pure zero-JS SVG with auto Dark/Light mode (<a href="./assets/architecture.wp">view source</a>).</sub>
 </p>
 
 ---
 
-### Open-Source Primitives
+### Flagship Open Source & Primitives
 
-| Project | What It Does | Stack | Release | Try / Repo |
-| :--- | :--- | :--- | :---: | :--- |
-| **[wirepulse](https://github.com/Rynia/wirepulse)** | Zero-JS animated architecture SVGs from a clean DSL, Mermaid import, or browser studio — built natively for GitHub READMEs. | TypeScript · SVG · 0 deps | [![npm](https://img.shields.io/npm/v/wirepulse?color=22d3ee&label=npm)](https://www.npmjs.com/package/wirepulse) | [Live Studio](https://rynia.github.io/wirepulse/) · `npx wirepulse studio` |
-| **[local-first-kernel](https://github.com/Rynia/local-first-kernel)** | Append-only reactive event micro-kernel with schema migrations and deterministic undo/redo. | TypeScript · EventLog | `v1.0.0` | [Repository](https://github.com/Rynia/local-first-kernel) |
-| **[expo-release-guard](https://github.com/Rynia/expo-release-guard)** | Pre-flight store safety CLI auditing Apple Privacy Manifests, permissions, and EAS profiles before submission. | Node.js · TypeScript · AST | `v1.0.0` | [Repository](https://github.com/Rynia/expo-release-guard) |
-| **[receipt-renderer](https://github.com/Rynia/receipt-renderer)** | Zero-dependency 9:16 retro thermal receipt AST engine with dual SVG and terminal ASCII output. | TypeScript · Canvas · SVG | `v1.0.0` | [Repository](https://github.com/Rynia/receipt-renderer) |
+#### [wirepulse](https://github.com/Rynia/wirepulse) `v0.6.1`
+
+[![npm](https://img.shields.io/npm/v/wirepulse?color=22d3ee&label=npm)](https://www.npmjs.com/package/wirepulse)
+
+Zero-JS animated architecture SVGs for GitHub READMEs, from a clean DSL, Mermaid, or Docker Compose.
+
+- **Zero runtime dependencies** · 64/64 tests · 1,700+ npm downloads · 5 external contributors
+- Monorepo detection · Mermaid import · Compose import with `--strict` · MCP server · OIDC provenance releases
+
+Try the [Live Studio](https://rynia.github.io/wirepulse/) or run it locally:
+
+```bash
+npx wirepulse studio
+```
+
+#### Earlier zero-dependency primitives
+
+| Project | What It Does | Release |
+| :--- | :--- | :---: |
+| **[local-first-kernel](https://github.com/Rynia/local-first-kernel)** | Event-log micro-kernel with schema migrations and deterministic undo/redo. | `v1.0.0` |
+| **[expo-release-guard](https://github.com/Rynia/expo-release-guard)** | Pre-flight store safety CLI for Apple Privacy Manifests, permissions, and EAS profiles. | `v1.0.0` |
+| **[receipt-renderer](https://github.com/Rynia/receipt-renderer)** | 9:16 thermal receipt engine with SVG and ASCII output. | `v1.0.0` |
+
+---
+
+### Open-Source Contributions
+
+| Pull Request | Change | Status |
+| :--- | :--- | :--- |
+| [typescript-eslint/typescript-eslint#13464](https://github.com/typescript-eslint/typescript-eslint/pull/13464) | `fix(typescript-estree)`: ignore non-type-aware parses in single-run fallback | Open |
+| [draarivpatel-ui/stillfield#24](https://github.com/draarivpatel-ui/stillfield/pull/24) | `fix(web)`: keep raw URL filename when bare `%` breaks `decodeURIComponent` | Merged |
+| [DhanushKenkiri/ctrlwhy#5](https://github.com/DhanushKenkiri/ctrlwhy/pull/5) | `feat(guard)`: detect removed dependencies in `pom.xml` and `build.gradle` | Merged |
+| [kwitosse/graphspotlight#387](https://github.com/kwitosse/graphspotlight/pull/387) | `feat(examples)`: add Restore sample button to GEXF example | Open |
 
 ---
 
 ### Shipped Products
 
-| Product | Description | Stack | Status | Link |
+| Product | Description | Stack | Status | Highlight |
 | :--- | :--- | :--- | :---: | :--- |
-| **[KALANLA](https://github.com/Rynia/KALANLA)** | Zero-waste Kitchen OS eliminating food waste with deterministic shelf-life telemetry and smart recipes. | React Native · Expo · SQLite | `iOS Live` | [rynia.github.io/KALANLA](https://rynia.github.io/KALANLA/) |
-| **[Rynia Studios](https://github.com/Rynia/RyniaStudioSite)** | Ambient software studio and interactive 3D WebGL spatial showcase. | Three.js · GSAP · Vite | `Live` | [ryniastudios.netlify.app](https://ryniastudios.netlify.app) |
+| **[Özmenler Cunda Enginarcısı](https://cunda-enginarcisi.pages.dev)** | Boutique Aegean producer storefront | Static HTML/CSS/JS · Cloudflare Pages | Live | 94.9% WebP media reduction |
+| **[Rynia Studios](https://ryniastudios.pages.dev)** | Independent studio showcase | Vite · TypeScript · Cloudflare Pages | Live | 1.77 KB JS |
 
 ---
 
@@ -61,11 +88,11 @@ Every open-source package I publish follows three non-negotiable rules:
 <p align="left">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/SVG_Motion-0891b2?style=flat-square&logo=svg&logoColor=white" alt="SVG" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/SVG_Motion-0891b2?style=flat-square&logo=svg&logoColor=white" alt="SVG Motion" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
 </p>
 
 ---
@@ -77,11 +104,11 @@ Every open-source package I publish follows three non-negotiable rules:
 </p>
 
 ```text
-2026 ACTIVE ROADMAP
-├─ wirepulse          ─── v0.3.0: Catppuccin/Nord themes, GitHub Action & sequence diagrams
-├─ KALANLA            ─── v1.1: Daily recipes, dessert category & Android production rollout
-├─ local-first-kernel ─── P2P Local Wi-Fi CRDT sync extension
-└─ expo-release-guard ─── Expanded Play Store & App Store static rule engine
+2026 FOCUS
+├─ wirepulse v0.6.x ─── Contributor issues #30–#32: Mermaid chained edges,
+│                       Compose depends_on labels, fewer edge crossings
+├─ Rynia Studios    ─── Performance-first client storefronts
+└─ Upstream OSS     ─── TypeScript / Node.js contributions
 ```
 
 ---
@@ -90,6 +117,6 @@ Every open-source package I publish follows three non-negotiable rules:
 
 **Rynia Studios** · *"Craft over bloat. The best software is software you own — on your device, without permission."*
 
-📫 **ryniastudios@gmail.com** · 🌐 **[ryniastudios.netlify.app](https://ryniastudios.netlify.app)** · 𝕏 **[@RyniaStudio](https://x.com/RyniaStudio)**
+📫 **ryniastudios@gmail.com** · 🌐 **[ryniastudios.pages.dev](https://ryniastudios.pages.dev)** · 𝕏 **[@RyniaStudio](https://x.com/RyniaStudio)**
 
 </div>

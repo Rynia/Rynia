@@ -1,27 +1,25 @@
-title: Rynia Systems — Open-Source Architecture
-subtitle: Zero-dependency TypeScript primitives powering production apps — animated with wirepulse
+title: Rynia Ecosystem — Open Source & Shipped Products
+subtitle: wirepulse v0.6.1, client storefronts and upstream contributions
 theme: auto
 direction: LR
-speed: normal
+speed: slow
 
-group oss "Zero-Dependency Primitives" color=cyan
 group prod "Shipped Products" color=violet
-group adopt "Ecosystem & Users" color=emerald
+group oss "Flagship OSS" color=cyan
+group eco "Ecosystem & Contributions" color=emerald
 
-node wirepulse "wirepulse" sub="Zero-JS Animated SVGs" icon=sparkles color=cyan badge="v0.2.0" group=oss pulse=true col=0 row=0
-node kernel "local-first-kernel" sub="EventLog Micro-Kernel" icon=cpu color=violet badge="v1.0.0" group=oss col=0 row=1
-node guard "expo-release-guard" sub="Store Safety CLI" icon=shield color=amber badge="v1.0.0" group=oss col=0 row=2
-node receipt "receipt-renderer" sub="9:16 Thermal AST" icon=code color=emerald badge="v1.0.0" group=oss col=0 row=3
+node cunda "Özmenler Cunda Enginarcısı" sub="Cloudflare Pages storefront" icon=globe color=amber badge="Live" group=prod col=0 row=1
+node studio "Rynia Studios" sub="1.77 KB JS showcase" icon=browser color=violet badge="Live" group=prod col=0 row=2
 
-node studio "Rynia Studios" sub="WebGL · Docs · Studio" icon=globe color=violet badge="Live" group=prod pulse=true col=1 row=0
-node kalanla "KALANLA" sub="Zero-Waste Kitchen OS" icon=mobile color=emerald badge="iOS Live" group=prod pulse=true col=1 row=2
+node wirepulse "wirepulse · Monorepo · Mermaid" sub="Compose · MCP · OIDC" icon=sparkles color=cyan badge="v0.6.1" group=oss pulse=true col=1 row=1
 
-node devs "OSS Developers" sub="npm · GitHub · Web" icon=terminal color=cyan group=adopt pulse=true col=2 row=0
-node users "Mobile Users" sub="App Store & Android" icon=user color=emerald group=adopt col=2 row=2
+node npm "npm" sub="wirepulse package" icon=terminal color=rose group=eco col=2 row=0
+node registry "Official MCP Registry" sub="io.github.Rynia/wirepulse" icon=cpu color=blue group=eco col=2 row=1
+node actions "GitHub Actions" sub="CI · OIDC release" icon=git color=emerald group=eco col=2 row=2
+node upstream "Upstream OSS PRs" sub="TypeScript · Node.js" icon=code color=violet group=eco col=2 row=3
 
-wirepulse -> studio "animated SVG" flow=packet color=cyan speed=fast packets=2
-studio -> devs "npx & web" flow=packet color=violet speed=fast
-kernel -> kalanla "state & undo" flow=packet color=violet
-guard -> kalanla "pre-flight" flow=dash color=amber
-receipt -> kalanla "thermal AST" flow=pulse color=emerald
-kalanla -> users "production" flow=packet color=emerald speed=fast packets=2
+studio -> cunda "case study" flow=dash color=amber
+studio -> wirepulse "showcases" flow=packet color=violet
+wirepulse -> npm "publish" flow=packet color=rose
+wirepulse -> registry "MCP server" flow=packet color=blue
+wirepulse -> actions "release" flow=dash color=emerald

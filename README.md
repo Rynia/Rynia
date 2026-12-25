@@ -8,7 +8,7 @@
 
 I’m an independent developer and the founder of [Rynia Studios](https://github.com/RyniaStudios). I build developer tools and lightweight websites. I’m particularly interested in compilers, graph layout and what can be done with the web platform alone.
 
-[Studio](https://ryniastudios.pages.dev) · [Open source](https://github.com/Rynia/wirepulse) · [Email](mailto:ryniastudios@gmail.com)
+[Studio](https://ryniastudios.com.tr) · [Open source](https://github.com/Rynia/wirepulse) · [Email](mailto:ryniastudios@gmail.com)
 
 ## Currently building
 
@@ -40,7 +40,7 @@ Written in TypeScript with zero runtime dependencies.
 ## Selected web work
 
 - **[Özmenler Cunda Enginarcısı](https://cunda-enginarcisi.pages.dev)** — static HTML, CSS and JavaScript.
-- **[Rynia Studios](https://ryniastudios.pages.dev)** — bilingual studio website with 1.77 KB of JavaScript.
+- **[Rynia Studios](https://ryniastudios.com.tr)** — bilingual studio website with 1.77 KB of JavaScript.
 
 ## Engineering preferences
 
@@ -48,4 +48,4 @@ I reach for the platform before a package, and add a dependency only when it cle
 
 ---
 
-[Website](https://ryniastudios.pages.dev) · [GitHub Organization](https://github.com/RyniaStudios) · [Contact](mailto:ryniastudios@gmail.com)
+[Website](https://ryniastudios.com.tr) · [GitHub Organization](https://github.com/RyniaStudios) · [Contact](mailto:ryniastudios@gmail.com)

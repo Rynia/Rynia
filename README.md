@@ -1,51 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-  <img src="./assets/architecture.svg" alt="Muharrem Özmen, independent developer and founder of Rynia Studios. Compiler pipeline: DSL, Mermaid and Compose become a graph, then a layout, then an SVG." width="100%" />
-</picture>
+<p align="center"><picture><source media="(max-width:1011px) and (prefers-color-scheme:dark)" width="430" srcset="./assets/cards/01-hero-mobile-dark.svg"><source media="(max-width:1011px)" width="430" srcset="./assets/cards/01-hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/01-hero-dark.svg"><img src="./assets/cards/01-hero-light.svg" width="100%" alt="Muharrem Özmen, Rynia Studios. Craft over bloat. Plain text to zero-JS animated SVG diagrams for GitHub READMEs. Below, an animated example: an AI agent request moving through 9 nodes in 5 stages."></picture></p>
 
-# Muharrem Özmen
+<p align="center"><sub>Generated with <a href="https://github.com/Rynia/wirepulse">wirepulse</a> · Zero JavaScript</sub></p>
 
-I’m an independent developer and the founder of [Rynia Studios](https://github.com/RyniaStudios). I build developer tools and lightweight websites. I’m particularly interested in compilers, graph layout and what can be done with the web platform alone.
+<!-- Keep the cards on one line each, without spaces between them: 50% + 50% leaves no room for a space.
+     "(prefers-color-scheme:dark)" has no space on purpose: GitHub rewrites only the spaced form for
+     viewers with a fixed theme, and that would drop the max-width condition. -->
+<p align="center"><a href="https://ryniastudios.com.tr/discord/github"><picture><source media="(max-width:1011px)" width="430" srcset="./assets/cards/02-discord-mobile.svg"><img src="./assets/cards/02-discord.svg" width="100%" alt="Discord: Building something? Show it on Discord. Early previews, project feedback, English and Turkish."></picture></a><a href="https://github.com/Rynia/wirepulse"><picture><source media="(max-width:1011px) and (prefers-color-scheme:dark)" width="430" srcset="./assets/cards/03-wirepulse-dark.svg"><source media="(max-width:1011px)" width="430" srcset="./assets/cards/03-wirepulse-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/03-wirepulse-dark.svg"><img src="./assets/cards/03-wirepulse-light.svg" width="50%" alt="wirepulse: compiles plain text, Mermaid or Docker Compose into animated architecture SVGs. 0 runtime dependencies, zero-JS SVG, MCP server."></picture></a><a href="https://github.com/Rynia/vibebrake"><picture><source media="(max-width:1011px) and (prefers-color-scheme:dark)" width="430" srcset="./assets/cards/04-vibebrake-dark.svg"><source media="(max-width:1011px)" width="430" srcset="./assets/cards/04-vibebrake-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/04-vibebrake-dark.svg"><img src="./assets/cards/04-vibebrake-light.svg" width="50%" alt="vibebrake: a deterministic Claude Code hook that catches A, B, A, B rewrite loops and asks you before the agent goes on. 0 AI, 0 dependencies."></picture></a><a href="https://github.com/search?q=author%3ARynia+-user%3ARynia+is%3Apr&amp;type=pullrequests"><picture><source media="(max-width:1011px) and (prefers-color-scheme:dark)" width="430" srcset="./assets/cards/05-open-source-dark.svg"><source media="(max-width:1011px)" width="430" srcset="./assets/cards/05-open-source-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/05-open-source-dark.svg"><img src="./assets/cards/05-open-source-light.svg" width="50%" alt="Open source: pull requests typescript-eslint#13464, stillfield#24 and ctrlwhy#5, with their current status."></picture></a><a href="https://ryniastudios.com.tr"><picture><source media="(max-width:1011px) and (prefers-color-scheme:dark)" width="430" srcset="./assets/cards/06-selected-work-dark.svg"><source media="(max-width:1011px)" width="430" srcset="./assets/cards/06-selected-work-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/06-selected-work-dark.svg"><img src="./assets/cards/06-selected-work-light.svg" width="50%" alt="Selected work: Rynia Studios (1.77 KB JS, no framework) and Özmenler Cunda Enginarcısı (static HTML, CSS and JS storefront for a local producer)."></picture></a></p>
 
-[Studio](https://ryniastudios.com.tr) · [Open source](https://github.com/Rynia/wirepulse) · [Discord](https://ryniastudios.com.tr/discord/github) · [Email](mailto:ryniastudios@gmail.com)
-
-## Currently building
-
-### [wirepulse](https://github.com/Rynia/wirepulse)
-
-A diagram compiler that turns text into animated architecture SVGs for GitHub READMEs.
-
-- Its own DSL, Mermaid and Docker Compose all compile to one shared graph.
-- Layered layout uses barycenter ordering to reduce edge crossings.
-- Monorepo workspaces can be discovered and drawn from the repository itself.
-- Output is animated SVG with no JavaScript.
-- A stdio MCP server exposes the compiler to coding agents.
-
-Written in TypeScript with zero runtime dependencies.
-
-[Source code](https://github.com/Rynia/wirepulse) · [Live Studio](https://rynia.github.io/wirepulse/) · [npm](https://www.npmjs.com/package/wirepulse)
-
-## Open-source contributions
-
-| Project | Pull request | Status |
-| :--- | :--- | :--- |
-| stillfield | [#24](https://github.com/draarivpatel-ui/stillfield/pull/24) | Merged |
-| ctrlwhy | [#5](https://github.com/DhanushKenkiri/ctrlwhy/pull/5) | Merged |
-| typescript-eslint | [#13464](https://github.com/typescript-eslint/typescript-eslint/pull/13464) | Open |
-| graphspotlight | [#387](https://github.com/kwitosse/graphspotlight/pull/387) | Landed via [#431](https://github.com/kwitosse/graphspotlight/pull/431) |
-
-[View my pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3ARynia+-user%3ARynia)
-
-## Selected web work
-
-- **[Özmenler Cunda Enginarcısı](https://cunda-enginarcisi.pages.dev)** — static HTML, CSS and JavaScript.
-- **[Rynia Studios](https://ryniastudios.com.tr)** — bilingual studio website with 1.77 KB of JavaScript.
-
-## Engineering preferences
-
-I reach for the platform before a package, and add a dependency only when it clearly earns its place. I prefer deterministic output, small surfaces and software that runs locally.
-
----
-
-[Website](https://ryniastudios.com.tr) · [GitHub Organization](https://github.com/RyniaStudios) · [Discord](https://ryniastudios.com.tr/discord/github) · [Contact](mailto:ryniastudios@gmail.com)
+[Website](https://ryniastudios.com.tr) · [GitHub Organization](https://github.com/RyniaStudios) · [Email](mailto:ryniastudios@gmail.com) · [X](https://x.com/RyniaStudio)

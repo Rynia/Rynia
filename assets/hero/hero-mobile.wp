@@ -1,0 +1,28 @@
+# Source of card 01 below 1012 px: same graph as hero.wp, top to bottom, short labels
+title: AI agent request, compiled by wirepulse
+theme: auto
+direction: TB
+motion: cascade
+flow: comet
+speed: normal
+
+node user "User" icon=user color=slate col=1 row=0 x=316 y=40
+node api "Gateway" icon=shield color=slate col=1 row=1 x=316 y=160
+node planner "Planner" icon=sparkles color=emerald col=1 row=2 x=316 y=280
+node memory "Memory" icon=database color=slate col=0 row=3 x=48 y=410
+node tools "MCP Tools" icon=plug color=slate col=1 row=3 x=316 y=410
+node sandbox "Sandbox" icon=terminal color=slate col=2 row=3 x=584 y=410
+node guard "Guard" icon=lock color=slate col=1 row=4 x=316 y=540
+node trace "Trace" icon=chart color=slate col=0 row=5 x=201 y=706
+node answer "Answer" icon=check color=emerald col=2 row=5 x=431 y=706
+
+user -> api color=emerald
+api -> planner color=emerald
+planner -> memory color=emerald
+planner -> tools color=emerald
+planner -> sandbox color=emerald
+memory -> guard color=emerald
+tools -> guard color=emerald
+sandbox -> guard color=emerald
+guard -> trace color=emerald
+guard -> answer color=emerald

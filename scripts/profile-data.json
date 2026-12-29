@@ -1,0 +1,12 @@
+{
+  "wirepulse": {
+    "release": "v0.7.0",
+    "stars": 6,
+    "forks": 26
+  },
+  "pulls": {
+    "typescript-eslint/typescript-eslint#13464": "open",
+    "draarivpatel-ui/stillfield#24": "merged",
+    "DhanushKenkiri/ctrlwhy#5": "merged"
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 80" width="860" height="80" role="img" aria-label="Discord: Building something? Show it on Discord. Early previews, project feedback, English and Turkish." font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<title>Discord: Building something? Show it on Discord. Early previews, project feedback, English and Turkish.</title>
+<rect x="8.5" y="4.5" width="843" height="71" rx="15" fill="#BEF264" stroke="#BEF264"/>
+<text x="32" y="45" font-size="13" fill="#090C0A" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" letter-spacing="0.06em">DISCORD</text><path d="M97 44.5L105.5 36M99.125 36H105.5V42.375" fill="none" stroke="#090C0A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128.5 28v24" stroke="#090C0A" stroke-opacity="0.3"/>
+<text x="148" y="46" font-size="17" fill="#090C0A" font-weight="700">Building something? Show it on Discord.</text>
+<text x="828" y="45" font-size="12" fill="#090C0A" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="end">Early previews · Project feedback · EN / TR</text>
+</svg>

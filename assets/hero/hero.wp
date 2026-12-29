@@ -1,0 +1,32 @@
+# Source of card 01 (desktop). Build: node scripts/build-profile.mjs --hero
+title: AI agent request, compiled by wirepulse
+theme: auto
+direction: LR
+motion: cascade
+flow: comet
+speed: normal
+
+# emerald and slate are remapped to the brand palette in scripts/build-profile.mjs
+group runtime "Agent Runtime" color=slate
+group context "Context & Tools" color=slate
+
+node user "User" sub="Chat · IDE" icon=user color=slate col=0 row=0 x=70 y=70
+node api "API Gateway" sub="Auth · Rate Limit" icon=shield color=slate col=0 row=1 x=70 y=196
+node planner "Agent Planner" sub="LLM · Orchestrator" icon=sparkles color=emerald group=runtime col=1 row=1 x=368 y=196
+node memory "Vector Memory" sub="Embeddings" icon=database color=slate group=context col=2 row=0 x=686 y=70
+node tools "MCP Tools" sub="JSON-RPC 2.0" icon=plug color=slate group=context col=2 row=1 x=686 y=196
+node sandbox "Code Sandbox" sub="Isolated Exec" icon=terminal color=slate group=context col=2 row=2 x=686 y=322
+node guard "Response Guard" sub="Citations · Policy" icon=lock color=slate col=3 row=1 x=1004 y=196
+node trace "Trace & Evals" sub="OpenTelemetry" icon=chart color=slate col=3 row=0 x=1004 y=70
+node answer "Final Answer" sub="Grounded Output" icon=check color=emerald col=3 row=2 x=1004 y=322
+
+user -> api "prompt" color=emerald
+api -> planner "route" color=emerald
+planner -> memory "recall" color=emerald
+planner -> tools "call" color=emerald
+planner -> sandbox "run" color=emerald
+memory -> guard "context" color=emerald
+tools -> guard "results" color=emerald
+sandbox -> guard "output" color=emerald
+guard -> trace "spans" color=emerald
+guard -> answer "stream" color=emerald

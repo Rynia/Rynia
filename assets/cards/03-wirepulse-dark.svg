@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 236" width="430" height="236" role="img" aria-label="wirepulse v0.7.0, v0.8.0 in preview. Compiles plain text, Mermaid or Docker Compose into animated architecture SVGs. 0 runtime dependencies, zero-JS SVG, MCP server. 6 stars, 26 forks." font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<title>wirepulse v0.7.0, v0.8.0 in preview. Compiles plain text, Mermaid or Docker Compose into animated architecture SVGs. 0 runtime dependencies, zero-JS SVG, MCP server. 6 stars, 26 forks.</title>
+<rect x="8.5" y="4.5" width="413" height="227" rx="15" fill="#090C0A" stroke="#1F2621"/>
+<text x="28" y="43" font-size="21" fill="#EDF2EB" font-weight="700" letter-spacing="-0.01em">wirepulse</text>
+<text x="402" y="41" font-size="13" fill="#EDF2EB" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="end">26</text>
+<g transform="translate(367 30)" fill="none" stroke="#9AA79C" stroke-width="1.3"><circle cx="3" cy="2.5" r="1.7"/><circle cx="10" cy="2.5" r="1.7"/><circle cx="6.5" cy="11.5" r="1.7"/><path d="M3 4.2v1.3a1.5 1.5 0 0 0 1.5 1.5h4A1.5 1.5 0 0 0 10 5.5V4.2M6.5 7v2.8"/></g>
+<text x="353" y="41" font-size="13" fill="#EDF2EB" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="end">6</text>
+<path transform="translate(326 30)" d="M7 .8l1.9 3.9 4.3.6-3.1 3 .7 4.3L7 10.6l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="#9AA79C" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="28" y="58" width="60" height="22" rx="6" fill="#BEF264"/><text x="58" y="73" font-size="11.5" fill="#090C0A" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">v0.7.0</text>
+<rect x="96.5" y="58.5" width="114" height="21" rx="6" fill="none" stroke="#2C362E"/><text x="153.5" y="73" font-size="11.5" fill="#9AA79C" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" text-anchor="middle">v0.8.0 preview</text>
+<text x="28" y="107" font-size="14.5" fill="#EDF2EB">Plain text, Mermaid or Docker Compose in.</text>
+<text x="28" y="128" font-size="14.5" fill="#EDF2EB">Animated architecture SVG out.</text>
+<rect x="28.5" y="146.5" width="373" height="39" rx="9" fill="#101510" stroke="#1F2621"/>
+<text x="42" y="171" font-size="12.5" fill="#BEF264" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">$</text>
+<text x="56" y="171" font-size="12.5" fill="#EDF2EB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">npx wirepulse build app.wp --light-dark</text>
+<text x="28" y="212" font-size="12" fill="#9AA79C" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">0 runtime deps · Zero-JS SVG · MCP</text>
+</svg>
